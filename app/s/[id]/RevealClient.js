@@ -30,14 +30,14 @@ export default function RevealClient({ id }) {
 
   if (state === "revealed") {
     return (
-      <div className="rounded-2xl bg-white shadow-sm border border-slate-200 p-8">
+      <div className="rounded-2xl bg-white shadow-sm border border-slate-200 p-8 dark:bg-slate-800 dark:border-slate-700">
         <h1 className="text-2xl font-bold text-brand-green">Dein Kennwort</h1>
-        <p className="mt-2 text-sm text-slate-600">
+        <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">
           Dieser Link ist jetzt verbraucht — nach dem Verlassen der Seite ist das
           Kennwort nicht mehr abrufbar.
         </p>
         <div className="mt-4 flex gap-2">
-          <pre className="flex-1 whitespace-pre-wrap break-words rounded-lg border border-slate-300 bg-slate-50 px-4 py-3 text-sm font-mono">
+          <pre className="flex-1 whitespace-pre-wrap break-words rounded-lg border border-slate-300 bg-slate-50 px-4 py-3 text-sm font-mono dark:bg-slate-900 dark:border-slate-600 dark:text-slate-100">
             {secret}
           </pre>
           <button
@@ -59,9 +59,9 @@ export default function RevealClient({ id }) {
         ? "Der Link ist abgelaufen."
         : "Der Link ist ungültig.";
     return (
-      <div className="rounded-2xl bg-white shadow-sm border border-slate-200 p-8 text-center">
+      <div className="rounded-2xl bg-white shadow-sm border border-slate-200 p-8 dark:bg-slate-800 dark:border-slate-700 text-center">
         <h1 className="text-2xl font-bold text-brand-gray">Nicht mehr verfügbar</h1>
-        <p className="mt-2 text-slate-600">{msg}</p>
+        <p className="mt-2 text-slate-600 dark:text-slate-300">{msg}</p>
         <Link href="/" className="mt-6 inline-block text-sm text-brand-blue hover:underline">
           ← Zur Startseite
         </Link>
@@ -70,9 +70,9 @@ export default function RevealClient({ id }) {
   }
 
   return (
-    <div className="rounded-2xl bg-white shadow-sm border border-slate-200 p-8 text-center">
+    <div className="rounded-2xl bg-white shadow-sm border border-slate-200 p-8 dark:bg-slate-800 dark:border-slate-700 text-center">
       <h1 className="text-2xl font-bold text-brand-blue">Kennwort für dich bereit</h1>
-      <p className="mt-2 text-slate-600">
+      <p className="mt-2 text-slate-600 dark:text-slate-300">
         Es wird <strong>nur einmal</strong> angezeigt und danach unwiderruflich
         gelöscht. Bereit?
       </p>

@@ -39,9 +39,9 @@ export default function CreatePage() {
 
   if (result) {
     return (
-      <div className="rounded-2xl bg-white shadow-sm border border-slate-200 p-8">
+      <div className="rounded-2xl bg-white shadow-sm border border-slate-200 p-8 dark:bg-slate-800 dark:border-slate-700">
         <h1 className="text-2xl font-bold text-brand-blue">Link erstellt ✅</h1>
-        <p className="mt-2 text-slate-600">
+        <p className="mt-2 text-slate-600 dark:text-slate-300">
           Dieser Link funktioniert <strong>genau einmal</strong>. Danach wird das
           Kennwort gelöscht.
         </p>
@@ -59,7 +59,7 @@ export default function CreatePage() {
               <input
                 readOnly
                 value={result.url}
-                className="flex-1 rounded-lg border border-slate-300 px-3 py-2 text-sm bg-slate-50"
+                className="flex-1 rounded-lg border border-slate-300 px-3 py-2 text-sm bg-slate-50 dark:bg-slate-900 dark:border-slate-600 dark:text-slate-100"
               />
               <button
                 onClick={copy}
@@ -68,7 +68,7 @@ export default function CreatePage() {
                 {copied ? "Kopiert!" : "Kopieren"}
               </button>
             </div>
-            <p className="mt-3 text-xs text-slate-500">
+            <p className="mt-3 text-xs text-slate-500 dark:text-slate-400">
               QR-Code z. B. dem Kunden zeigen oder den Link weitergeben.
             </p>
           </div>
@@ -85,18 +85,18 @@ export default function CreatePage() {
   }
 
   return (
-    <div className="rounded-2xl bg-white shadow-sm border border-slate-200 p-8">
+    <div className="rounded-2xl bg-white shadow-sm border border-slate-200 p-8 dark:bg-slate-800 dark:border-slate-700">
       <h1 className="text-2xl font-bold text-brand-blue">
         Kennwort sicher übermitteln
       </h1>
-      <p className="mt-2 text-slate-600">
+      <p className="mt-2 text-slate-600 dark:text-slate-300">
         Erzeuge einen Einmal-Link für deinen Kunden. Das Kennwort lässt sich genau
         einmal abrufen und wird danach automatisch gelöscht.
       </p>
 
       <form onSubmit={onSubmit} className="mt-6 space-y-5">
         <div>
-          <label className="block text-sm font-medium text-slate-700">
+          <label className="block text-sm font-medium text-slate-700 dark:text-slate-200">
             Kennwort / Geheimnis
           </label>
           <textarea
@@ -104,18 +104,18 @@ export default function CreatePage() {
             rows={3}
             autoFocus
             placeholder="z. B. das WLAN-Passwort oder die Zugangsdaten…"
-            className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 outline-none"
+            className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 outline-none dark:bg-slate-900 dark:border-slate-600 dark:text-slate-100 dark:placeholder:text-slate-500"
           />
         </div>
 
         <div>
-          <label className="block text-sm font-medium text-slate-700">
+          <label className="block text-sm font-medium text-slate-700 dark:text-slate-200">
             Gültigkeit
           </label>
           <select
             name="expiresHours"
             defaultValue="24"
-            className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-brand-blue outline-none"
+            className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-brand-blue outline-none dark:bg-slate-900 dark:border-slate-600 dark:text-slate-100"
           >
             <option value="1">1 Stunde</option>
             <option value="24">24 Stunden</option>

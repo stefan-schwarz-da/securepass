@@ -6,10 +6,21 @@
   color-scheme: light;
 }
 
+html.dark {
+  color-scheme: dark;
+}
+
 body {
-  @apply bg-slate-50 text-slate-800 antialiased;
+  @apply bg-slate-50 text-slate-800 antialiased transition-colors;
   background-image:
     radial-gradient(1200px 600px at 100% -10%, rgba(14, 107, 170, 0.10), transparent),
     radial-gradient(900px 500px at -10% 110%, rgba(243, 146, 0, 0.08), transparent);
   background-attachment: fixed;
+}
+
+html.dark body {
+  @apply bg-slate-950 text-slate-200;
+  background-image:
+    radial-gradient(1200px 600px at 100% -10%, rgba(14, 107, 170, 0.18), transparent),
+    radial-gradient(900px 500px at -10% 110%, rgba(243, 146, 0, 0.10), transparent);
 }
