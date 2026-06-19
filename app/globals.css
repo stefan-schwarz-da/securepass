@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-slate-50 text-slate-800 antialiased;
+  background-image:
+    radial-gradient(1200px 600px at 100% -10%, rgba(14, 107, 170, 0.10), transparent),
+    radial-gradient(900px 500px at -10% 110%, rgba(243, 146, 0, 0.08), transparent);
+  background-attachment: fixed;
+}
